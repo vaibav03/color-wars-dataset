@@ -1,6 +1,6 @@
 """Rebuild the board of a Color Wars game at any turn.
 
-Usage:  python tools/decode.py data/boards_final/r01-s01.json 500
+Usage:  python tools/decode.py data/boards/r01-s01.json 500
 Prints the board at turn 500 (34 rows of 36 chars).
 In code:  from decode import boards;  for turn, board in boards(path): ...
 """

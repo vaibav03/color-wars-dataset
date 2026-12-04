@@ -1,5 +1,5 @@
 // Rebuild the board of a Color Wars game at any turn (browser or Node).
-// const g = await (await fetch('data/boards_final/r01-s01.json')).json();
+// const g = await (await fetch('data/boards/r01-s01.json')).json();
 // const all = boards(g);  // all[t] = 1224-char string, row by row (36 columns, 34 rows)
 function boards(g) {
   const out = [g.start], bd = g.start.split('');
